@@ -42,15 +42,6 @@
 
 ---
 
-## 📊 GitHub Activity
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=IKairuu&show_icons=true&include_all_commits=false&count_private=true&theme=github_dark&hide_border=false" alt="Kyle's GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IKairuu&layout=compact&langs_count=6&theme=github_dark" alt="Most Used Languages" />
-</p>
-
----
-
 ## 🏆 Competitions
 
  | Date | Competitions | Achievements |
@@ -68,9 +59,6 @@
 <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
 </a>
 
-<a href="https://discord.gg/68Sv5SvgZ">
-<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
-</a>
 
 <a href="mailto:abandiakyle2112@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>

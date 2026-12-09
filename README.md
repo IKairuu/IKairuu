@@ -37,7 +37,7 @@
 <img src="https://img.shields.io/badge/Docker-0175C2?style=for-the-badge&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/n8n-181a1c?style=for-the-badge&logo=n8n&logoColor=e02550"/>
 <img src="https://img.shields.io/badge/Render-181717?style=for-the-badge&logo=render&logoColor=white"/>
-<img src="https://img.shields.io/badge/Replit-F05032?style=for-the-badge&logo=replit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Bash-FFFFFF?style=for-the-badge&logo=gnubash&logoColor=black"/>
   <img src="https://img.shields.io/badge/Ubuntu-FF6C37?style=for-the-badge&logo=ubuntu&logoColor=white"/>
 </p>
 
